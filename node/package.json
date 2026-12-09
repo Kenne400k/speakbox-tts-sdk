@@ -1,0 +1,28 @@
+{
+  "name": "speakbox-tts",
+  "version": "0.1.0",
+  "description": "Official zero-dependency Node.js SDK for SpeakBox AI Voice, Vietnamese Text-to-Speech, Voice Cloning, and Word-Level SRT APIs",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "text-to-speech",
+    "tts",
+    "vietnamese-tts",
+    "voice-cloning",
+    "srt",
+    "speakbox",
+    "ai-voice"
+  ],
+  "homepage": "https://speakbox.io/",
+  "bugs": {
+    "url": "https://speakbox.io/support"
+  },
+  "author": "SpeakBox (https://speakbox.io)",
+  "license": "MIT"
+}
